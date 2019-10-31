@@ -13,7 +13,8 @@ Preferences → Plugins → Marketplace → 搜索“Api Generator” → Instal
 ![](images/success.png)
 上传效果如图：
 ![](images/upload_result.jpg)
-备注：token获取方法：登录yapi → 选择项目 → 设置 → token配置 → 点击复制按钮。
+备注：token获取方法：登录yapi → 选择项目 → 设置 → token配置 → 点击复制按钮。如图：
+![](images/get_token.png)
 ## 解析规则
 ### 入参解析
 ![](images/param_resolve.png)
